@@ -1,5 +1,9 @@
 # STM-86 LITE
 
+<p align="center">
+  <img src="logo.png" width="640" alt="STM-86 LITE logo">
+</p>
+
 STM-86 LITE is a bare-metal **8086 real-mode PC emulator** running on an
 **STM32F429ZGT6** development board. A 1 MB external SRAM is used as the guest
 physical memory, an ILI9341 320x240 panel on the FMC 8080 bus displays
@@ -140,7 +144,7 @@ to other directories). For compatibility, the firmware also falls back to
 ├── screenshots/                  # real-hardware application screenshots used in README
 ├── tools/
 │   └── bmp2logo.py               # regenerate boot_logo.c from logo.bmp
-├── logo.bmp
+├── logo.bmp / logo.png           # 1-bit boot splash source and README logo
 └── docs/
     ├── HARDWARE.md               # circuit and pin-level hardware description
     ├── BOM.md                    # bill of materials
