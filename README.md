@@ -48,6 +48,38 @@ standard PC/XT-class machine.
     calibration, ABOUT and INFO pages.
   - Snapshot save/load, CPU/SRAM/TF error screens.
 
+## Screenshots
+
+Real-hardware captures from the STM-86 LITE 320x240 TFT panel, showing DOS and
+Windows software running on the board:
+
+<table>
+<tr>
+<td align="center"><img src="screenshots/doom.jpg" width="380" alt="DOOM"><br><sub><b>DOOM</b> - id Software</sub></td>
+<td align="center"><img src="screenshots/tc1.jpg" width="380" alt="Turbo C 1"><br><sub><b>Turbo C</b> - IDE (1)</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="screenshots/tc2.jpg" width="380" alt="Turbo C 2"><br><sub><b>Turbo C</b> - IDE (2)</sub></td>
+<td align="center"><img src="screenshots/tc3.jpg" width="380" alt="Turbo C 3"><br><sub><b>Turbo C</b> - IDE (3)</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="screenshots/helloworld.jpg" width="380" alt="Hello World compiled with Turbo C"><br><sub><b>Hello World</b> - compiled with Turbo C</sub></td>
+<td align="center"><img src="screenshots/win203logo.jpg" width="380" alt="Windows 2.03 boot logo"><br><sub><b>Windows 2.03</b> - boot logo</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="screenshots/win203.jpg" width="380" alt="Windows 2.03 desktop"><br><sub><b>Windows 2.03</b> - desktop</sub></td>
+<td align="center"><img src="screenshots/win300.jpg" width="380" alt="Windows 3.0"><br><sub><b>Windows 3.0</b> - real-mode desktop</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="screenshots/word1.jpg" width="380" alt="Word for Windows (1)"><br><sub><b>Microsoft Word for Windows</b> (1)</sub></td>
+<td align="center"><img src="screenshots/word2.jpg" width="380" alt="Word for Windows (2)"><br><sub><b>Microsoft Word for Windows</b> (2)</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="screenshots/word3.jpg" width="380" alt="Word for Windows (3)"><br><sub><b>Microsoft Word for Windows</b> (3)</sub></td>
+<td></td>
+</tr>
+</table>
+
 ## Hardware at a glance
 
 See [docs/HARDWARE.md](docs/HARDWARE.md) for the full circuit-level description
@@ -105,6 +137,7 @@ to other directories). For compatibility, the firmware also falls back to
 │   ├── stm86_host.py             # Tk serial console / keyboard / touchpad GUI
 │   ├── requirements.txt
 │   └── run_host.bat
+├── screenshots/                  # real-hardware application screenshots used in README
 ├── tools/
 │   └── bmp2logo.py               # regenerate boot_logo.c from logo.bmp
 ├── logo.bmp
